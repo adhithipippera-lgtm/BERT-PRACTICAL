@@ -9,6 +9,7 @@ This project predicts whether a movie review is Positive or Negative.
 - Scikit-Learn
 - TF-IDF
 - Logistic Regression
+- Tokenization
 
 ## Example
 
